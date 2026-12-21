@@ -1,16 +1,38 @@
-## Hi there 👋
+# Olá! Sou Andreganhar 👋
 
-<!--
-**Andreganhar/Andreganhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Development | Cybersecurity
 
-Here are some ideas to get you started:
+Sou estudante de Informática, interessado em desenvolvimento de software, redes de computadores e cibersegurança.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou a desenvolver as minhas competências em programação e segurança informática, através de estudos e projetos práticos.
+
+## 🧑‍💻 Áreas de interesse
+
+- Desenvolvimento de software
+- Cibersegurança
+- Redes de computadores
+- Administração Linux
+- Segurança da informação
+
+## 🛠️ Tecnologias em aprendizagem
+
+- C
+- Linux
+- Git & GitHub
+- SQL
+- HTML, CSS e JavaScript
+
+## 🎯 Objetivos
+
+- Desenvolver projetos de programação.
+- Aprender segurança ofensiva e defensiva.
+- Construir laboratórios de cibersegurança.
+- Melhorar continuamente as minhas competências técnicas.
+
+## 📫 Contacto
+
+- GitHub: https://github.com/Andreganhar
+
+---
+
+*"Learning, building and securing technology."*
